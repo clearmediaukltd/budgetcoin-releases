@@ -73,6 +73,7 @@
 </li>
 <li>Enter the balance in the account’s own currency, then choose <strong>Add account</strong>.</li>
 </ol>
+<p><strong>Budget account or tracking account?</strong> Make it a budget account if you spend from it, so its money counts towards Ready to Assign. If it’s savings you won’t spend, make it a tracking account: its value then follows the exchange rate by itself, and rate changes never touch your budget.</p>
 <p>The starting rate is saved as a rate you entered, on the balance date.</p>
 <p>The account’s balance and transactions are shown in its own currency, everywhere.</p>
 <h2 id="keeping-rates-up-to-date"><a class="header" href="#keeping-rates-up-to-date">Keeping rates up to date</a></h2>
@@ -98,6 +99,26 @@
 <p>Once saved, a transaction keeps its rate. Editing it later doesn’t re-convert it at today’s rate, so last month’s budget never changes behind your back. To correct a rate, edit the transaction and change it. When you edit a transaction, <strong>Booked as</strong> shows what it counted for in your budget’s currency. Point at an amount in the register to see the same thing.</p>
 <h2 id="transfers-between-currencies"><a class="header" href="#transfers-between-currencies">Transfers between currencies</a></h2>
 <p>When you transfer between two accounts in different currencies, enter the amount that leaves this account, then fill in <strong>Amount in</strong> <em>(other currency)</em>: what arrived in the other account. The two sides count as the same value in your budget, so a transfer never changes Ready to Assign.</p>
+<h2 id="when-the-exchange-rate-moves"><a class="header" href="#when-the-exchange-rate-moves">When the exchange rate moves</a></h2>
+<p>Your budget counts a budget account in another currency at the rates its transactions were booked at. As rates move, the account becomes worth more or less in your budget’s currency than your budget counts. For example, €1,150 put in when €1 was worth £0.87 counts as £1,000, but at £0.83 it’s worth £950. Your budget doesn’t change by itself. You decide when it should match.</p>
+<p>Once the difference is big enough, the account’s register shows a <strong>Worth today</strong> tile next to its balance: what the account is worth at the latest rate, and what your budget counts. Point at it to see the rate and its date.</p>
+<p>To bring your budget into line, choose <strong>Update to today’s rate</strong> in the account’s register:</p>
+<ol>
+<li>Check the figures and the rate used.</li>
+<li>Choose where the difference goes. A loss is taken from <strong>Ready to Assign</strong> or a category, and a gain is added to one.</li>
+<li>Choose <strong>Update</strong>.</li>
+</ol>
+<p>This adds an <strong>Exchange rate change</strong> to the register, dated today. It doesn’t change the account’s balance in its own currency, only what your budget counts for it (shown under it as <em>counts as</em>). Change its memo if you like, but nothing else. To undo it, delete it or press <strong>⌘Z</strong> on a Mac or <strong>Ctrl+Z</strong> on Windows and Linux. Reports include it like any other transaction.</p>
+<h3 id="on-the-budget-screen"><a class="header" href="#on-the-budget-screen">On the budget screen</a></h3>
+<p>When your accounts in other currencies have drifted far enough in total, the current month shows a note under Ready to Assign, for example <em>−£46.77 from exchange rates</em>. Select it to see each account’s difference:</p>
+<ul>
+<li><strong>Update</strong> next to an account opens the same window as in its register.</li>
+<li><strong>Update all</strong> updates every listed account at once and puts every change in Ready to Assign. It asks first, and it can be undone in one step.</li>
+</ul>
+<h3 id="choosing-when-they-show"><a class="header" href="#choosing-when-they-show">Choosing when they show</a></h3>
+<p>Rates move a little every day, so small differences stay hidden. In <strong>Settings → Exchange rates</strong>, <strong>Show rate changes</strong> sets how big a difference must be, as a share of the account’s value (or of all those accounts together, on the budget screen): always, or once it reaches 0.5%, 1% (the default), 2% or 5%.</p>
+<h3 id="closing-an-account"><a class="header" href="#closing-an-account">Closing an account</a></h3>
+<p>When you close a budget account in another currency with nothing left in it, any amount your budget still counts for it goes to Ready to Assign, as an exchange rate change.</p>
 <h2 id="importing"><a class="header" href="#importing">Importing</a></h2>
 <p>Bank statements for an account in another currency are read in that currency, and each transaction is converted at the latest rate you’ve entered. Enter at least one transaction (or the account’s starting balance) with a rate first.</p>
       <nav class="help-pager" aria-label="Previous and next page">

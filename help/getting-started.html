@@ -80,10 +80,10 @@
 <h2 id="the-setup-tour"><a class="header" href="#the-setup-tour">The setup tour</a></h2>
 <p>A new budget starts with a short tour that shows you, one step at a time, how to set it up. Each step moves on by itself once you’ve done what it asks; the last one just shows you around. The rest of the window dims, a ring highlights the control to use, and a large tip beside it explains what to do:</p>
 <ol>
-<li><strong>Add your first account.</strong> Choose <strong>Add account</strong> in the sidebar. The tour moves on by itself once the account is saved.</li>
-<li><strong>Start with a group.</strong> Open the <strong>⋯</strong> menu at the top of the Category column, choose <strong>Add group</strong> and give it a name, such as “Bills”. The tour moves on by itself once the group is added.</li>
-<li><strong>Add categories to your group.</strong> Choose <strong>＋</strong> at the end of the group’s row and type a name. The tour moves on once it’s added. You can add more categories and groups any time.</li>
-<li><strong>Assign all your money.</strong> Type amounts into <strong>Assigned</strong>. The tip shows how much is still to assign, and the tour moves on when it reaches zero. (If there’s nothing to assign, choose <strong>Next</strong>.)</li>
+<li><strong>Add your first account.</strong> Choose <strong>Add account</strong> in the sidebar and enter what’s in the account today as its <strong>Current balance</strong>. That’s the money you’ll budget with, so if you leave it blank the dialog checks with you first. The tour moves on by itself once the account is saved.</li>
+<li><strong>Start with a group.</strong> Open the <strong>⋯</strong> menu at the top of the Category column and choose <strong>Add group</strong>. The name box suggests “Monthly Bills”. Press Enter to keep it or type your own. The tour moves on by itself once the group is added.</li>
+<li><strong>Add categories to your group.</strong> Choose <strong>＋</strong> at the end of the group’s row. The name box suggests “Rent”. Press Enter to keep it or type your own. The tour moves on once it’s added. You can add more categories and groups any time.</li>
+<li><strong>Assign all your money.</strong> Type amounts into <strong>Assigned</strong>. That’s how much you’re budgeting for each category this month. The tip shows how much is still to assign, and the tour moves on when it reaches zero. (If there’s nothing to assign, choose <strong>Next</strong>.)</li>
 <li><strong>Record money in and out.</strong> The tour opens your account so you can enter a transaction. When you’re paid, enter it as an <strong>Inflow</strong> with the category <strong>Income for this month</strong>: it goes into Ready to Assign. (The balance you entered in step 1 is already there, so don’t enter this month’s pay again.) The tour moves on once you’ve entered a transaction.</li>
 <li><strong>See your budget.</strong> The tour goes back to the budget and highlights the <strong>Available</strong> amount of the category you just spent from. Choose <strong>Finish</strong> to end the tour.</li>
 </ol>
@@ -93,7 +93,7 @@
 <p>Choose <strong>Add account</strong> in the sidebar. Give the account a name, pick its type and enter its <strong>current balance</strong> and the date of that balance. For a credit card or loan, enter what you owe as a negative amount by typing a minus sign first (for example <code>-25000</code> for −£250.00). You can type sums here too (see <a href="reference/amount-maths.html">Typing amounts and sums</a>).</p>
 <ul>
 <li><strong>Budget accounts</strong> (current, savings, cash, credit cards) count towards <strong>Ready to Assign</strong>.</li>
-<li><strong>Tracking accounts</strong> (investments, property, loans) only show a balance. Untick <strong>On budget</strong> to make any account a tracking account.</li>
+<li><strong>Tracking accounts</strong> (investments, property, loans) only show a balance. When you add an account, its <strong>Kind</strong> (<strong>Budget account</strong> or <strong>Tracking account</strong>) is picked from its type. You can choose the other one, but you can’t change it later.</li>
 </ul>
 <p>To record spending and income, select the account in the sidebar. See <a href="how-to/transactions.html">Entering transactions</a>.</p>
 <p><strong>Credit cards</strong> work like your other budget accounts:</p>
@@ -103,7 +103,7 @@
 <li>Debt the card had when you added it is money you’ve already spent, so it comes out of <strong>Ready to Assign</strong>. If that makes Ready to Assign negative, take money back from some categories until you’ve caught up.</li>
 <li>If you overspend a category on the card, it’s treated like any other overspending (see below).</li>
 </ul>
-<p><strong>Close or delete an account.</strong> At the top of an account, choose <strong>⋯</strong> (Account actions) next to its type. <strong>Close account</strong> takes it off the sidebar’s main list but keeps its history (find it under <strong>Closed accounts</strong>; it needs a zero balance). <strong>Delete account…</strong> removes the account and all its transactions, after telling you how many. Transfers to other accounts aren’t lost: they stay in those accounts as ordinary transactions marked <strong>Needs a category</strong>, so their balances don’t change. <strong>Undo</strong> brings a deleted account back.</p>
+<p><strong>Close or delete an account.</strong> At the top of an account, choose <strong>⋯</strong> (Account actions) next to its type. <strong>Close account</strong> takes it off the sidebar’s main list but keeps its history (find it under <strong>Closed accounts</strong> near the bottom of the sidebar; it needs a zero balance). <strong>Delete account…</strong> removes the account and all its transactions, after telling you how many. Transfers to other accounts aren’t lost: they stay in those accounts as ordinary transactions marked <strong>Needs a category</strong>, so their balances don’t change. <strong>Undo</strong> brings a deleted account back.</p>
 <h2 id="add-groups-and-categories"><a class="header" href="#add-groups-and-categories">Add groups and categories</a></h2>
 <p>Categories are what your money is for, like “Rent” or “Groceries”. Groups keep related categories together, like “Bills” or “Everyday”.</p>
 <ul>
@@ -119,13 +119,13 @@
 <li><strong>From the keyboard:</strong> select a name with Tab, then press <strong>⌥↑ / ⌥↓</strong> (<strong>Alt+↑ / Alt+↓</strong> on Windows) to move it one place. A category at the top or bottom of its group moves into the next group.</li>
 <li><strong>Collapse a group</strong> with the arrow before its name to hide its categories; select it again to expand. <strong>Collapse all</strong> / <strong>Expand all</strong>, just above the first group, (or <strong>⌥-click</strong>, Alt-click, on any group’s arrow) does every group at once. Each group’s row always shows its totals for every month (assigned, activity and available, including hidden categories), so a collapsed group still shows its money. The budget remembers which groups are collapsed.</li>
 <li><strong>Reorder accounts</strong> in the sidebar the same way: drag an account, or use <strong>⌥↑ / ⌥↓</strong>. Accounts move within their own list (budget or tracking).</li>
-<li><strong>Collapse the sidebar’s lists</strong> by selecting <strong>Budget accounts</strong> or <strong>Tracking accounts</strong>. This computer remembers which are collapsed.</li>
+<li><strong>Collapse the sidebar’s lists</strong> by selecting <strong>Budget accounts</strong> or <strong>Tracking accounts</strong>. This computer remembers which are collapsed. A collapsed list shows its accounts’ total in your budget’s currency. For an open list, point at its heading to see the total. <strong>Closed accounts</strong> have no balance, so their list shows how many accounts it holds instead.</li>
 <li><strong>Widen the sidebar</strong> by dragging its right edge (or focus the edge and use ← / →) so long account names fit; double-click the edge for the standard width. Hover over a name to see it in full.</li>
 <li>Reordering can be undone like any other change.</li>
 </ul>
 <h2 id="assign-your-money"><a class="header" href="#assign-your-money">Assign your money</a></h2>
 <p>The top of each month shows <strong>Ready to Assign</strong>: money you have that hasn’t been assigned to a category yet. Select a category’s <strong>Assigned</strong> amount, type how much to give it, and press <strong>Enter</strong>. Ready to Assign goes down as you assign. Aim for zero. If it goes below zero the header says <strong>Overassigned</strong> and you should take money back from a category.</p>
-<p>Below it, the header shows how that figure adds up:</p>
+<p>Select <strong>Ready to Assign</strong> to see how that figure adds up. It opens in every month at once, and this computer remembers whether you left it open. While it’s shut, point at <strong>Ready to Assign</strong> to see the same lines:</p>
 <ul>
 <li><strong>Left over from</strong> last month: money that wasn’t assigned last month.</li>
 <li><strong>Income for</strong> this month: income marked <em>Income for this month</em> this month, plus anything marked <em>Income for next month</em> last month.</li>
@@ -133,7 +133,7 @@
 <li><strong>Assigned in</strong> this month: money you’ve assigned to categories this month.</li>
 </ul>
 <p>Money you assign in a later month doesn’t change this month’s Ready to Assign: it comes out of that later month’s. If you plan ahead further than your money goes, the later month shows <strong>Overassigned</strong>.</p>
-<p>If you’ve marked income as <em>Income for next month</em>, an <strong>Income held for</strong> line shows how much is waiting for next month. It’s in your accounts but not yet in Ready to Assign. In 6-month view, point at Ready to Assign to see the same breakdown.</p>
+<p>If you’ve marked income as <em>Income for next month</em>, an <strong>Income held for</strong> line shows how much is waiting for next month. It’s in your accounts but not yet in Ready to Assign. In 6-month view, point at the amount to see the breakdown.</p>
 <p>The <strong>Available</strong> column shows what’s left in each category. A negative amount, shown in orange, means the category is overspent. Assign more to it, or it comes out of next month’s Ready to Assign (see <a href="how-to/overspending.html">Overspending</a>).</p>
 <h2 id="auto-assign-a-month"><a class="header" href="#auto-assign-a-month">Auto-assign a month</a></h2>
 <p>Instead of filling in every category by hand, choose <strong>Auto-assign</strong> next to a month’s name. Each option shows how much it would assign and how many categories it changes:</p>
