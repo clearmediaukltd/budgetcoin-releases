@@ -32,8 +32,9 @@ html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
 a { color: var(--link); }
 :focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 6px; }
-h1, h2, h3 { line-height: 1.08; margin: 0 0 14px; letter-spacing: -0.025em; }
+h1, h2, h3 { line-height: 1.08; margin: 0 0 14px; letter-spacing: -0.025em; overflow-wrap: break-word; }
 h2 { font-size: clamp(32px, 4.5vw, 48px); font-weight: 800; }
+@media (max-width: 360px) { h2 { font-size: 28px; } }
 h3 { font-size: 19px; letter-spacing: -0.01em; }
 p { margin: 0 0 14px; }
 .wrap { max-width: 1160px; margin: 0 auto; padding: 0 28px; }
@@ -70,9 +71,11 @@ html { scroll-padding-top: 96px; }
 .site-head nav a:hover { color: #fff; }
 .site-head nav .nav-cta { color: #2a1a00; background: var(--gold); padding: 8px 16px; border-radius: 999px; }
 @media (max-width: 720px) { .site-head nav .hide-sm { display: none; } }
+@media (max-width: 400px) { .wrap { padding-left: 20px; padding-right: 20px; } .site-head ul { gap: 10px; } .site-head nav a, .lang-menu summary { font-size: 14px; } .brand { font-size: 18px; gap: 8px; } .brand img { width: 30px; height: 30px; } .site-head nav .nav-cta { padding: 8px 12px; } }
+@media (max-width: 360px) { .site-head ul { gap: 6px; } .brand { font-size: 17px; gap: 6px; } .site-head nav .nav-cta { padding: 8px 10px; } }
 
-.hero-body { display: grid; grid-template-columns: 1fr 1.15fr; gap: 56px; align-items: center; padding: 56px 0 110px; }
-@media (max-width: 960px) { .hero-body { grid-template-columns: 1fr; padding-bottom: 80px; } }
+.hero-body { display: grid; grid-template-columns: 1fr 1.15fr; gap: 56px; align-items: center; padding-top: 56px; padding-bottom: 110px; }
+@media (max-width: 960px) { .hero-body { grid-template-columns: minmax(0, 1fr); padding-bottom: 80px; } }
 .hero .tagline { color: var(--gold); font-weight: 700; margin-bottom: 18px; }
 .hero h1 { font-size: clamp(44px, 6.4vw, 78px); font-weight: 850; letter-spacing: -0.04em; margin-bottom: 22px; }
 .hero h1 em { font-style: normal; background: linear-gradient(90deg, var(--teal), var(--gold)); -webkit-background-clip: text; background-clip: text; color: transparent; }
@@ -122,7 +125,8 @@ html { scroll-padding-top: 96px; }
 /* ---------- Stats strip ---------- */
 .stats { margin-top: -54px; position: relative; z-index: 4; }
 .stats ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 20px 50px -30px rgba(11, 26, 36, .45); }
-@media (max-width: 760px) { .stats ul { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) { .stats ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .stats li { padding: 20px 16px; } .stats b { font-size: 28px; } }
 .stats li { padding: 26px 24px; border-left: 1px solid var(--border); }
 .stats li:first-child { border-left: 0; }
 .stats b { display: block; font-size: 34px; font-weight: 850; letter-spacing: -0.03em; color: var(--teal-deep); }
@@ -171,6 +175,7 @@ section { padding: 110px 0; }
 .file .chip { position: absolute; background: #fff; color: var(--ink); font-weight: 700; font-size: 13px; border-radius: 999px; padding: 6px 12px; box-shadow: 0 10px 30px -10px rgba(0,0,0,.6); }
 .file .chip.a { top: 18px; left: -30px; }
 .file .chip.b { bottom: 40px; right: -34px; background: var(--gold); color: #2a1a00; }
+@media (max-width: 600px) { .file .chip.a { left: 8px; } .file .chip.b { right: 8px; } }
 
 /* Languages */
 .langs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
@@ -247,17 +252,18 @@ section { padding: 110px 0; }
 /* ---------- Multi-currency ---------- */
 .fx-section { background: linear-gradient(180deg, transparent, rgba(45,212,191,.08) 30%, rgba(247,200,77,.08) 100%); }
 .fx-split { display: grid; grid-template-columns: 1.05fr 1fr; gap: 64px; align-items: center; }
-@media (max-width: 960px) { .fx-split { grid-template-columns: 1fr; } }
+@media (max-width: 960px) { .fx-split { grid-template-columns: minmax(0, 1fr); } }
 .fx-lede { color: var(--muted); font-size: 19px; margin-bottom: 30px; }
 .fx-points { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 30px; }
 @media (max-width: 600px) { .fx-points { grid-template-columns: 1fr; } }
 .fx-points h3 { font-size: 17px; margin-bottom: 4px; padding-left: 16px; border-left: 3px solid var(--gold); }
 .fx-points p { color: var(--muted); font-size: 15.5px; margin: 0; padding-left: 19px; }
 .fx-card { background: linear-gradient(160deg, var(--ink), var(--ink-2)); color: #fff; border-radius: 24px; padding: 28px; box-shadow: 0 40px 70px -35px rgba(11,26,36,.8); position: relative; }
+@media (max-width: 400px) { .fx-card { padding: 20px; } .fx-list li { column-gap: 10px; } }
 .fx-card::before { content: ""; position: absolute; inset: -1px; border-radius: 24px; padding: 1px; background: linear-gradient(135deg, rgba(45,212,191,.7), rgba(247,200,77,.5)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
 .fx-head { color: rgba(255,255,255,.6); font-size: 13px; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; margin-bottom: 14px; }
 .fx-list { list-style: none; padding: 0; margin: 0; }
-.fx-list li { display: grid; grid-template-columns: 52px 1fr auto; grid-template-rows: auto auto; column-gap: 14px; align-items: center; padding: 12px 0; border-top: 1px solid rgba(255,255,255,.09); }
+.fx-list li { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; grid-template-rows: auto auto; column-gap: 14px; align-items: center; padding: 12px 0; border-top: 1px solid rgba(255,255,255,.09); }
 .fx-flag { grid-row: span 2; width: 52px; height: 36px; border-radius: 9px; display: grid; place-items: center; font-weight: 800; font-size: 13px; letter-spacing: .04em; background: rgba(45,212,191,.16); color: var(--teal); }
 .fx-list li:nth-child(even) .fx-flag { background: rgba(247,200,77,.16); color: var(--gold); }
 .fx-name { font-weight: 600; }
