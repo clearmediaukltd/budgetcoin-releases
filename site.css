@@ -66,6 +66,7 @@ html { scroll-padding-top: 96px; }
 .site-head .wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: #fff; text-decoration: none; letter-spacing: -0.02em; }
 .brand img { width: 34px; height: 34px; }
+.brand .tm { font-size: .5em; font-weight: 700; vertical-align: super; margin-left: 1px; }
 .site-head ul { display: flex; align-items: center; gap: 26px; list-style: none; margin: 0; padding: 0; }
 .site-head nav a { color: rgba(255,255,255,.78); text-decoration: none; font-weight: 600; font-size: 15px; }
 .site-head nav a:hover { color: #fff; }
